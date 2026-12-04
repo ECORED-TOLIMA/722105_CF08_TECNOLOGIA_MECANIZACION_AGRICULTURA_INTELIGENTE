@@ -464,7 +464,7 @@
       .col-lg-12
         figure.mb-0
           .video
-            iframe(width="560" height="315" src="https://www.youtube.com/embed/vdPrCjWJSHo?si=X4NxENRo3LLXAua_" title="Video: manejo, reporte y prevención de fallas" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+            iframe(width="1337" height="752" src="https://www.youtube.com/embed/FizfKMrmMc0" title="El ruido que nadie registro" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
 
     Separador
     #t_4_7.titulo-segundo.color-acento-contenido
