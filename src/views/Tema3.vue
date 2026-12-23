@@ -93,7 +93,7 @@
     .row.justify-content-center.mb-5
       .col-lg-10
         figure.mb-0
-          img.w-100(src="@/assets/curso/temas/t3/img-1.png" alt="Operador sentado en un tractor estacionado mientras revisa en el monitor la configuración del sistema de guiado.")
+          img.w-100(src="@/assets/curso/temas/t3/img-1.png" alt="Figura 3 que muestra a un operador sentado en la cabina de un tractor estacionado, ejemplificando la revisión de los parámetros del sistema de guiado mediante un monitor instalado en dicha cabina.")
 
     .titulo-pastilla.mb-4
       img(src="@/assets/curso/icon.svg" alt="")

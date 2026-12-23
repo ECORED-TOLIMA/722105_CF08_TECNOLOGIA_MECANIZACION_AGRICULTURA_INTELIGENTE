@@ -91,7 +91,7 @@ export default {
         crearPregunta(
           5,
           '¿Qué función cumple el segmento de control de un sistema GNSS?',
-          'b',
+          'c',
           [
             'Generar las líneas guía que seguirá el tractor dentro del lote.',
             'Supervisar los satélites y actualizar información de navegación.',

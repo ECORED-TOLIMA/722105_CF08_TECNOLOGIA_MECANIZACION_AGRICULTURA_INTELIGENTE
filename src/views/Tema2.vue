@@ -39,7 +39,7 @@
                 .col-md-auto.mb-3.mb-md-0
                   img.tema2-icono(src="@/assets/curso/temas/t2/img3.svg" alt="")
                 .col
-                  p.mb-0 Comprende los satélites que orbitan alrededor de la tierra y transmiten señales con información de tiempo y datos para determinar su posición orbital. El receptor utiliza estas señales para estimar su distancia a los satélites y calcular una posición. La distribución de los satélites observados influye en la calidad de ese cálculo.
+                  p.mb-0 Comprende los satélites que orbitan alrededor de la Tierra y transmiten señales con información de tiempo y datos para determinar su posición orbital. El receptor utiliza estas señales para estimar su distancia a los satélites y calcular una posición. La distribución de los satélites observados influye en la calidad de ese cálculo.
               p.mb-0 En el trabajo agrícola, la recepción puede cambiar cuando la máquina se aproxima a árboles, construcciones o relieves que obstruyen parte del cielo. Por ello, percibir varios satélites no significa que todos aporten mediciones de igual calidad. La disponibilidad de distintas constelaciones amplía las posibilidades de recepción, pero no elimina las dificultades del entorno.
           .row(titulo="Segmento de control")
             .col-12
@@ -154,7 +154,7 @@
       .col-lg-9.mb-4.mb-lg-0.order-2.order-lg-1
         p.mb-4 RTK significa Real-Time Kinematic, o posicionamiento cinemático en tiempo real. Esta técnica utiliza mediciones de la fase de la señal portadora y datos de una estación base o una red de referencia para obtener una posición de alta exactitud.
         .tarjeta.tema2-formula.p-4.mb-4
-          p.mb-0 En una configuración con base local, la estación permanece en un punto de coordenadas conocidas y transmite información al receptor móvil de la máquina, denominado rover. El intercambio puede realizarse por radio o mediante una conexión a internet. En RTK de red, varias estaciones proporcionan información que se procesa para generar las correcciones utilizadas por el móvil.
+          p.mb-0 En una configuración con base local, la estación permanece en un punto de coordenadas conocidas y transmite información al receptor móvil de la máquina, denominado #[i rover]. El intercambio puede realizarse por radio o mediante una conexión a internet. En RTK de red, varias estaciones proporcionan información que se procesa para generar las correcciones utilizadas por el móvil.
         p.mb-0 El receptor puede mostrar estados como fijo o flotante, que representan distintas condiciones de resolución de las mediciones. La solución fija suele permitir el desempeño centimétrico esperado, pero debe evaluarse junto con los indicadores de calidad y las condiciones de recepción.
       .col-lg-3.col-8.mb-4.mb-lg-0.order-1.order-lg-2
         img.w-100.h-100.object-fit-cover(src="@/assets/curso/temas/t2/img12.png" alt="")    
@@ -281,11 +281,11 @@
                 td Posición angular respecto a un elipsoide y un sistema de referencia.
                 td Posición sobre un plano definido por una proyección cartográfica.
               tr
-                td Uso frecuente
+                td Uso frecuente.
                 td Intercambio de ubicaciones y datos GNSS.
                 td Cartografía y cálculos de distancias y áreas con los controles de escala correspondientes.
               tr
-                td Información necesaria
+                td Información necesaria.
                 td Sistema de referencia, unidades, hemisferios y orden de las coordenadas.
                 td Sistema de referencia, proyección, origen o zona, unidades y orden de los ejes.
 
@@ -338,7 +338,7 @@
 
     .row.align-items-center.justify-content-center.mb-4
       .col-lg-8.mb-4.mb-lg-0.order-2.order-lg-1
-        p Las coordenadas y las alturas necesitan superficies y referencias que permitan interpretarlas. El elipsoide, el geoide y el datum se relacionan entre sí, pero no representan lo mismo.
+        p Las coordenadas y las alturas necesitan superficies y referencias que permitan interpretarlas. El elipsoide, el geoide y el #[i datum] se relacionan entre sí, pero no representan lo mismo.
         p.mb-4 Los siguientes conceptos permiten diferenciar la superficie matemática utilizada en el posicionamiento, la referencia relacionada con la gravedad y el marco en el que se expresan las coordenadas:
         LineaTiempoD.color-acento-botones
           p.mb-0(numero="1" titulo="Elipsoide") Superficie matemática regular, ligeramente achatada en los polos, que aproxima la forma general de la Tierra. Sirve de referencia para calcular coordenadas geodésicas, como latitud y longitud, y alturas elipsoidales. Su geometría permite realizar cálculos de posicionamiento, aunque no representa las irregularidades del terreno ni el nivel medio del mar.
@@ -364,7 +364,7 @@
             .tema2-calculo.p-4
               p.tema2-calculo__operacion.mb-0 H ≈ 120 − 25 = 95 m
 
-    p.mb-4 Estos valores son ilustrativos. La conversión requiere un modelo compatible con las referencias utilizadas; además, no deben confundirse las alturas ortométricas con las alturas normales ni el geoide con el cuasigeoide. geodesy.noaa.gov
+    p.mb-4 Estos valores son ilustrativos. La conversión requiere un modelo compatible con las referencias utilizadas; además, no deben confundirse las alturas ortométricas con las alturas normales ni el geoide con el cuasigeoide.
 
     p.mb-4 En labores de nivelación se comprueba el tipo de altura, el modelo vertical y la calidad de las mediciones. La exactitud horizontal centimétrica no asegura la misma exactitud vertical, por lo que el desempeño debe validarse antes de utilizar las cotas para diseñar pendientes o drenajes.
     .row.justify-content-center.align-items-center

@@ -281,7 +281,7 @@
     #t_5_6.titulo-segundo.color-acento-contenido
       h2 5.6 Mejoramiento continuo: análisis comparativo y validación de medidas
 
-    p.mb-4 El mejoramiento continuo consiste en revisar sistemáticamente los resultados y aplicar cambios sustentados en evidencias. Puede organizarse mediante el ciclo PHVA: Planear, Hacer, Verificar y Actuar. Este enfoque relaciona los objetivos, la ejecución, la medición y las decisiones posteriores, como explica la orientación de ISO sobre el enfoque basado en procesos.
+    p.mb-4 El mejoramiento continuo consiste en revisar sistemáticamente los resultados y aplicar cambios sustentados en evidencias. Puede organizarse mediante el ciclo PHVA: Planear, Hacer, Verificar y Actuar. Este enfoque relaciona los objetivos, la ejecución, la medición y las decisiones posteriores, favoreciendo la mejora sistemática de los procesos.
 
     .bloque-texto-g.tema5-bloque-mejoramiento.p-3.p-sm-4.p-md-5.mb-4
       .bloque-texto-g__img(aria-hidden="true")

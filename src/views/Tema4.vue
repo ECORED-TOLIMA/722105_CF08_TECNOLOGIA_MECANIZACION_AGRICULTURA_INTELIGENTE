@@ -539,8 +539,8 @@
           h5 Figura 4.
           span Ciclo de evaluación de la operación
         figure.mb-4
-          img.d-none.d-lg-block.w-100(src="@/assets/curso/temas/t4/img37.svg" alt="Figura 6 que relaciona el ciclo de evaluación de la operación mediante cinco etapas: registrar la operación, calcular indicadores, analizar resultados, definir acciones y verificar resultados.")
-          img.d-block.d-lg-none.w-100(src="@/assets/curso/temas/t4/img38.svg" alt="Figura 6 que relaciona el ciclo de evaluación de la operación mediante cinco etapas: registrar la operación, calcular indicadores, analizar resultados, definir acciones y verificar resultados.")
+          img.d-none.d-lg-block.w-100(src="@/assets/curso/temas/t4/img37.svg" alt="Figura 4 que relaciona el ciclo de evaluación de la operación mediante cinco etapas: registrar la operación, calcular indicadores, analizar resultados, definir acciones y verificar resultados.")
+          img.d-block.d-lg-none.w-100(src="@/assets/curso/temas/t4/img38.svg" alt="Figura 4 que relaciona el ciclo de evaluación de la operación mediante cinco etapas: registrar la operación, calcular indicadores, analizar resultados, definir acciones y verificar resultados.")
     
     .row.justify-content-center.align-items-center
       .col-lg-10
