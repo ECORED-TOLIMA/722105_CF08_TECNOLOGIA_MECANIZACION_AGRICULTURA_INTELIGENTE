@@ -325,7 +325,7 @@
 
     p.mb-4 Para realizar la conversión inversa se toma la parte entera como grados, se multiplica la fracción por 60 para obtener los minutos y se repite la operación con la fracción restante para obtener los segundos. Si se utiliza el valor redondeado de 4,60833°, el resultado es aproximadamente 4° 36′ 30″.
 
-    p.mb-4 Al ingresar los datos se verifica si el programa solicita primero latitud o longitud y si utiliza coma o punto como separador decimal. Cambiar el formato entre grados decimales y sexagesimales no equivale a transformar el datum ni la proyección.
+    p.mb-4 Al ingresar los datos se verifica si el programa solicita primero latitud o longitud y si utiliza coma o punto como separador decimal. Cambiar el formato entre grados decimales y sexagesimales no equivale a transformar el #[i datum] ni la proyección.
 
     img.w-100(src="@/assets/curso/temas/t2/img16.png" alt="")
 
